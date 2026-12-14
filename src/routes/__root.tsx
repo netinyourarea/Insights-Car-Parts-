@@ -103,12 +103,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
     ],
     scripts: [
-      { src: "https://www.googletagmanager.com/gtag/js?id=AW-18527249643", async: true },
+      { src: "https://www.googletagmanager.com/gtm.js?id=G-91F4L8MXTL", async: true },
       {
         children: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'AW-18527249643');`,
+gtag('js', new Date());`,
       },
     ],
   }),
